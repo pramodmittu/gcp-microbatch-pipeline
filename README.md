@@ -1,6 +1,6 @@
 # Create README.md
 cat > ~/gcp-microbatch-pipeline/README.md << 'EOF'
-# GCP Microbatch Pipeline 🚀
+# GCP Microbatch Pipeline 
 
 A production-ready microbatch data pipeline on Google Cloud Platform that ingests real-time events, processes them with Apache Spark, and loads them into BigQuery every 15 minutes.
 
